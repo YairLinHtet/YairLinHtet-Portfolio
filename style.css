@@ -156,7 +156,12 @@ h2 {
   display: inline-flex;
   gap: 1rem;
 }
-
+.social-link a > i {
+  transition: color 0.3s ease;
+}
+.social-link a:hover > i {
+  color: var(--third-color);
+}
 .hero-top-right {
   flex: 0 1 50%;
   display: flex;

@@ -19,7 +19,7 @@
   },
   {
     "name": "STEM4Girls Educational Web Platform",
-    "image": "/assets/screen-shot/stemforgirls.png",
+    "image": "/assets/screen-shot/stem4girls.png",
     "alt": "Second-Project-Screenshot",
     "tech": ["HTML", "CSS", "JavaScript"],
     "description": "I created a web platform to help students plan their study schedules and roadmaps. I built responsive UI layouts and learning tools using JavaScript, HTML, and CSS.",

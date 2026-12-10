@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Green Tvet Myingyan Website",
+    "image": "/assets/screen-shot/green-web.png",
+    "alt": "Green Tvet-Screenshot",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "description": "I built a website for our school environment project. It includes a daily green habit tracker, leaderboards, and a daily quiz. I designed and coded the web pages using HTML, CSS, and JavaScript.",
+    "codeUrl": "https://github.com/YairLinHtet/greentvet-mgn",
+    "liveUrl": "https://greentvet-mgn.netlify.app"
+  },
+  {
+    "name": "Uma Guide MM",
+    "image": "/assets/screen-shot/uma-web.png",
+    "alt": "Uma Guide MM-Screenshot",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "description": "I designed and coded a fan encyclopedia website for the Uma Musume Pretty Derby game. It connects character gameplay guides with the real-world histories of Japanese racehorses using HTML, CSS, JavaScript, and JSON datasets.",
+    "codeUrl": "https://github.com/YairLinHtet/uma-guide-mm",
+    "liveUrl": "https://umaguidemm.vercel.app"
+  },
+  {
+    "name": "STEM4Girls Educational Web Platform",
+    "image": "/assets/screen-shot/stemforgirls.png",
+    "alt": "Second-Project-Screenshot",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "description": "I created a web platform to help students plan their study schedules and roadmaps. I built responsive UI layouts and learning tools using JavaScript, HTML, and CSS.",
+    "codeUrl": "https://github.com/YairLinHtet/ICT-STEM4GIRLS",
+    "liveUrl": "https://stemforgirls.netlify.app"
+  },
+  {
+    "name": "Warazein Electrical Services Website",
+    "image": "/assets/screen-shot/warazein.png",
+    "alt": "Second-Project-Screenshot",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "description": "I designed and developed a business website for an electrical service provider. It shows service details, prices, and work portfolios with a responsive layout.",
+    "codeUrl": "https://github.com/YairLinHtet/warazein-electric",
+    "liveUrl": "https://warazeinelectric.netlify.app"
+  }
+]
